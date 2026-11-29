@@ -82,7 +82,7 @@ This experimental study on hardfacing alloys directly inspired my applied ML pla
 ### 🚀 Employee Management System (Enterprise HRMS)
 **Production-ready HR platform** managing full employee lifecycle with AI-powered recruitment.  
 - Spring Boot 3 + Thymeleaf + Docker + CI/CD + RBAC  
-🔗 [Repository](https://github.com/TheComputationalCore/employee-management) | 🌐 [Live Demo](https://employee-management-qhfh.onrender.com)
+🔗 [Repository](https://github.com/TheComputationalCore/employee-management) | 🌐 [Live Demo](https://employee-management-4yjm.onrender.com)
 
 ### 🚌 sarathi
 **Real-time distributed bus booking platform** modeling civilizational mobility networks with Spring Boot, React, Redis, and WebSockets. 
