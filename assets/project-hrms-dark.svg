@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%">
+  <rect width="1200" height="175" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0" y="0" width="8" height="175" rx="4" fill="#F59E0B" />
+  <text x="36" y="42" font-family="ui-monospace, monospace" font-size="12" fill="#FBBF24" letter-spacing="1">04 // ENTERPRISE ARCHITECTURE · FULL LIFECYCLE &amp; CI/CD</text>
+  <text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="26" font-weight="700" fill="#F8FAFC">🚀 Employee Management System (Enterprise HRMS)</text>
+  <text x="36" y="116" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" fill="#94A3B8">Containerized Spring Boot 3 platform with RBAC security, automated recruitment scoring, payroll &amp; CI/CD.</text>
+  <g transform="translate(36, 134)" font-family="ui-monospace, monospace" font-size="11.5">
+    <rect width="145" height="24" rx="4" fill="#1E293B" /><text x="12" y="16" fill="#FBBF24">RBAC + Spring Sec</text>
+    <rect x="155" y="0" width="140" height="24" rx="4" fill="#1E293B" /><text x="167" y="16" fill="#38BDF8">Docker + Actions</text>
+    <rect x="305" y="0" width="145" height="24" rx="4" fill="#1E293B" /><text x="317" y="16" fill="#CBD5E1">PostgreSQL + Swagger</text>
+  </g>
+  <g transform="translate(885, 34)" font-family="ui-monospace, monospace" font-size="11">
+    <rect x="0" y="0" width="240" height="28" rx="5" fill="#1E293B" stroke="#F59E0B" />
+    <circle cx="222" cy="14" r="4" fill="#FBBF24">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" begin="0s" repeatCount="indefinite" />
+    </circle>
+    <text x="16" y="18" fill="#FDE68A">✓ CI/CD Matrix Build</text>
+
+    <rect x="0" y="38" width="240" height="28" rx="5" fill="#1E293B" stroke="#38BDF8" />
+    <circle cx="222" cy="52" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" begin="0.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="16" y="56" fill="#BAE6FD">✓ Multi-Stage Docker</text>
+
+    <rect x="0" y="76" width="240" height="28" rx="5" fill="#1E293B" stroke="#34D399" />
+    <circle cx="222" cy="90" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" begin="1.0s" repeatCount="indefinite" />
+    </circle>
+    <text x="16" y="94" fill="#A7F3D0">✓ RBAC &amp; Audit Logs</text>
+  </g>
+</svg>

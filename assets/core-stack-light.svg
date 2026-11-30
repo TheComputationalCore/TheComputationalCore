@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%">
+  <rect width="1200" height="360" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="36" y="38" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#0284C7" letter-spacing="1.4">THE COMPUTATIONAL CORE · INTEGRATED DOMAIN TOPOLOGY</text>
+
+  <g stroke-width="2" fill="none">
+    <path d="M 490,175 L 395,125" stroke="#0284C7" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 490,215 L 395,265" stroke="#059669" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 710,175 L 805,125" stroke="#4F46E5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 710,215 L 805,265" stroke="#D97706" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <g transform="translate(600, 195)">
+    <circle r="106" fill="#0284C7" opacity="0.08">
+      <animate attributeName="r" values="98;112;98" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle r="100" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+    <circle r="86" fill="none" stroke="#4F46E5" stroke-width="1.2" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite" />
+    </circle>
+    <text x="0" y="-16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0284C7" letter-spacing="1">NUCLEUS</text>
+    <text x="0" y="8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Computational</text>
+    <text x="0" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Core</text>
+    <text x="0" y="50" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">Physics × ML × Code</text>
+  </g>
+
+  <g transform="translate(36, 62)">
+    <rect width="360" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect width="5" height="122" rx="2.5" fill="#0284C7" />
+    <circle cx="338" cy="24" r="4" fill="#0284C7">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">🧠 Applied ML &amp; Explainable AI</text>
+    <text x="20" y="56" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Python · Scikit-Learn · NumPy · SciPy</text>
+    <text x="20" y="80" font-family="ui-monospace, monospace" font-size="12" fill="#475569">SHAP Feature Attribution · Surrogates</text>
+    <text x="20" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#0369A1">Validation · Residual &amp; Sensitivity Analysis</text>
+  </g>
+
+  <g transform="translate(36, 206)">
+    <rect width="360" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect width="5" height="122" rx="2.5" fill="#059669" />
+    <circle cx="338" cy="24" r="4" fill="#059669">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">⚙️ Mechanics, FEA &amp; Robotics</text>
+    <text x="20" y="56" font-family="ui-monospace, monospace" font-size="12" fill="#475569">ANSYS Finite Element Simulation</text>
+    <text x="20" y="80" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Materials Informatics · TIG Hardfacing</text>
+    <text x="20" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#047857">Mechatronics · Control · Smart Manufacturing</text>
+  </g>
+
+  <g transform="translate(804, 62)">
+    <rect width="360" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="355" width="5" height="122" rx="2.5" fill="#4F46E5" />
+    <circle cx="336" cy="24" r="4" fill="#4F46E5">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">⚡ Enterprise &amp; Distributed Systems</text>
+    <text x="20" y="56" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Java 17/21 · Spring Boot 3 · Spring Security</text>
+    <text x="20" y="80" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Redis State · WebSockets · PostgreSQL</text>
+    <text x="20" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#4338CA">React · Flask · Thymeleaf · REST / OpenAPI</text>
+  </g>
+
+  <g transform="translate(804, 206)">
+    <rect width="360" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="355" width="5" height="122" rx="2.5" fill="#D97706" />
+    <circle cx="336" cy="24" r="4" fill="#D97706">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">🐳 MLOps &amp; Production Delivery</text>
+    <text x="20" y="56" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Docker Multi-Stage Containers</text>
+    <text x="20" y="80" font-family="ui-monospace, monospace" font-size="12" fill="#475569">GitHub Actions Automated CI/CD</text>
+    <text x="20" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#B45309">Render Cloud · Git · Linux · Reproducibility</text>
+  </g>
+</svg>

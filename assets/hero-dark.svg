@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%">
+  <defs>
+    <linearGradient id="bgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060911" />
+      <stop offset="55%" stop-color="#0D1526" />
+      <stop offset="100%" stop-color="#09111E" />
+    </linearGradient>
+    <radialGradient id="glowD" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#060911" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="barD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <pattern id="meshD" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.8" />
+      <circle cx="0" cy="0" r="1" fill="#334155" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bgD)" stroke="#1E293B" stroke-width="2" />
+  <rect width="1200" height="340" rx="18" fill="url(#meshD)" opacity="0.65" />
+  <rect width="1200" height="340" rx="18" fill="url(#glowD)" />
+
+  
+  <g transform="translate(975, 170)">
+    <circle r="122" fill="none" stroke="#1E293B" stroke-width="1" />
+    <circle r="102" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="18 8 4 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite" />
+    </circle>
+    <circle r="76" fill="none" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="30 10">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite" />
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="none" stroke="#34D399" stroke-width="1.6" />
+      <line x1="0" y1="-54" x2="0" y2="54" stroke="#34D399" stroke-width="0.8" opacity="0.5" />
+      <line x1="-47" y1="-27" x2="47" y2="27" stroke="#34D399" stroke-width="0.8" opacity="0.5" />
+      <line x1="47" y1="-27" x2="-47" y2="27" stroke="#34D399" stroke-width="0.8" opacity="0.5" />
+    </g>
+    <circle r="18" fill="#38BDF8" opacity="0.25">
+      <animate attributeName="r" values="12;26;12" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.35;0.1;0.35" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle r="7" fill="#38BDF8" />
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite" />
+      <circle cx="102" cy="0" r="4.5" fill="#34D399" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="180" to="-180" dur="11s" repeatCount="indefinite" />
+      <circle cx="76" cy="0" r="3.5" fill="#F59E0B" />
+    </g>
+    <text x="0" y="142" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B" letter-spacing="1.5">KERNEL // v2026.11</text>
+  </g>
+
+  
+  <g transform="translate(54, 42)">
+    <rect width="390" height="30" rx="15" fill="#0B2239" stroke="#38BDF8" stroke-width="1" />
+    <circle cx="18" cy="15" r="4.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="19" font-family="ui-monospace, monospace" font-size="12" fill="#7DD3FC" letter-spacing="0.6">@TheComputationalCore · RESEARCH &amp; SYSTEMS</text>
+  </g>
+
+  <text x="54" y="132" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">Dinesh Chandra</text>
+  <rect x="54" y="148" width="460" height="4.5" rx="2.25" fill="url(#barD)" />
+  <rect x="54" y="148" width="70" height="4.5" rx="2.25" fill="#FFFFFF" opacity="0.75">
+    <animate attributeName="x" values="54;444;54" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="54" y="188" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="19.5" font-weight="600" fill="#E2E8F0">Applied Machine Learning Engineer · Engineering Systems · Robotics</text>
+
+  <g transform="translate(54, 218)" font-family="ui-monospace, monospace" font-size="12.5">
+    <rect x="0" y="0" width="224" height="34" rx="7" fill="#111C31" stroke="#334155" />
+    <text x="14" y="21" fill="#38BDF8">🎓 9.74 CGPA · 2nd Rank</text>
+
+    <rect x="236" y="0" width="236" height="34" rx="7" fill="#111C31" stroke="#334155" />
+    <text x="250" y="21" fill="#34D399">📄 IOP Published Researcher</text>
+
+    <rect x="484" y="0" width="246" height="34" rx="7" fill="#111C31" stroke="#334155" />
+    <text x="498" y="21" fill="#A5B4FC">⚙️ Surrogate ML &amp; Java 21</text>
+  </g>
+
+  <text x="54" y="296" font-family="ui-monospace, monospace" font-size="11.5" fill="#64748B" letter-spacing="0.8">FOCUS // MATERIALS_INFORMATICS · ANSYS_FEA_SURROGATES · EXPLAINABLE_AI · DISTRIBUTED_ARCHITECTURES</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="100%">
+  <rect width="1200" height="165" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+  <text x="36" y="36" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.2">END-TO-END COMPUTATIONAL ENGINEERING LIFECYCLE</text>
+
+  <g transform="translate(36, 56)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif">
+    <rect x="0" y="0" width="205" height="82" rx="8" fill="#111827" stroke="#38BDF8" stroke-width="1.6" />
+    <circle cx="188" cy="16" r="3.5" fill="#38BDF8"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="0s" repeatCount="indefinite" /></circle>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#38BDF8">01. Physical &amp; Lab Data</text>
+    <text x="16" y="54" font-size="12" fill="#94A3B8">ANSYS FEA &amp; Experiments</text>
+
+    <path d="M 209,41 L 236,41" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.8s" repeatCount="indefinite" />
+    </path>
+
+    <rect x="240" y="0" width="205" height="82" rx="8" fill="#111827" stroke="#818CF8" stroke-width="1.6" />
+    <circle cx="428" cy="16" r="3.5" fill="#818CF8"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="0.5s" repeatCount="indefinite" /></circle>
+    <text x="256" y="30" font-size="13" font-weight="700" fill="#A5B4FC">02. Surrogate Modeling</text>
+    <text x="256" y="54" font-size="12" fill="#94A3B8">Scikit-Learn &amp; Validation</text>
+
+    <path d="M 449,41 L 476,41" stroke="#818CF8" stroke-width="2" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.8s" repeatCount="indefinite" />
+    </path>
+
+    <rect x="480" y="0" width="205" height="82" rx="8" fill="#111827" stroke="#34D399" stroke-width="1.6" />
+    <circle cx="668" cy="16" r="3.5" fill="#34D399"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="1.0s" repeatCount="indefinite" /></circle>
+    <text x="496" y="30" font-size="13" font-weight="700" fill="#34D399">03. Explainability (XAI)</text>
+    <text x="496" y="54" font-size="12" fill="#94A3B8">SHAP Feature Attribution</text>
+
+    <path d="M 689,41 L 716,41" stroke="#34D399" stroke-width="2" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.8s" repeatCount="indefinite" />
+    </path>
+
+    <rect x="720" y="0" width="205" height="82" rx="8" fill="#111827" stroke="#F59E0B" stroke-width="1.6" />
+    <circle cx="908" cy="16" r="3.5" fill="#F59E0B"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="1.5s" repeatCount="indefinite" /></circle>
+    <text x="736" y="30" font-size="13" font-weight="700" fill="#FBBF24">04. Scalable API &amp; State</text>
+    <text x="736" y="54" font-size="12" fill="#94A3B8">Spring Boot · Flask · Redis</text>
+
+    <path d="M 929,41 L 956,41" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.8s" repeatCount="indefinite" />
+    </path>
+
+    <rect x="960" y="0" width="168" height="82" rx="8" fill="#111827" stroke="#F472B6" stroke-width="1.6" />
+    <circle cx="1112" cy="16" r="3.5" fill="#F472B6"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="2.0s" repeatCount="indefinite" /></circle>
+    <text x="976" y="30" font-size="13" font-weight="700" fill="#F472B6">05. Cloud CI/CD</text>
+    <text x="976" y="54" font-size="12" fill="#94A3B8">Docker · Actions · Live</text>
+  </g>
+</svg>
