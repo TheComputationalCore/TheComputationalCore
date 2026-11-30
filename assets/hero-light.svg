@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="accentGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <pattern id="gridLight" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bgLight)" stroke="#CBD5E1" stroke-width="2" />
+  <rect width="1200" height="320" rx="16" fill="url(#gridLight)" opacity="0.8" />
+
+  <g transform="translate(820, 40)" opacity="0.9">
+    <circle cx="170" cy="120" r="95" fill="none" stroke="#0284C7" stroke-width="1.3" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 170 120" to="360 170 120" dur="30s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="170" cy="120" r="65" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-dasharray="12 4">
+      <animateTransform attributeName="transform" type="rotate" from="360 170 120" to="0 170 120" dur="20s" repeatCount="indefinite" />
+    </circle>
+    <polygon points="170,70 213,95 213,145 170,170 127,145 127,95" fill="none" stroke="#059669" stroke-width="1.8" />
+    <circle cx="170" cy="120" r="14" fill="#0284C7" opacity="0.18">
+      <animate attributeName="r" values="12;20;12" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="170" cy="120" r="6" fill="#0284C7" />
+    <line x1="170" y1="25" x2="170" y2="215" stroke="#CBD5E1" stroke-width="1" />
+    <line x1="75" y1="120" x2="265" y2="120" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+
+  <g transform="translate(56, 44)">
+    <rect width="275" height="28" rx="14" fill="#E0F2FE" stroke="#0284C7" stroke-width="1" />
+    <circle cx="18" cy="14" r="4.5" fill="#059669">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#0369A1" letter-spacing="0.5">@TheComputationalCore · ACTIVE</text>
+  </g>
+
+  <text x="56" y="128" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="48" font-weight="800" fill="#0F172A" letter-spacing="-1">Dinesh Chandra</text>
+  <rect x="56" y="144" width="420" height="4" rx="2" fill="url(#accentGradL)" />
+
+  <text x="56" y="182" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="19" font-weight="600" fill="#334155">Applied Machine Learning Engineer · Engineering Systems · Robotics &amp; Manufacturing</text>
+
+  <g transform="translate(56, 214)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    <rect x="0" y="0" width="215" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="14" y="20" fill="#0284C7">🎓 B.Tech Mech · 9.74 CGPA</text>
+
+    <rect x="228" y="0" width="225" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="242" y="20" fill="#059669">📄 IOP Published Researcher</text>
+
+    <rect x="466" y="0" width="235" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="480" y="20" fill="#4F46E5">⚙️ Physics-Informed ML &amp; Java</text>
+  </g>
+
+  <text x="56" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748B">SYS.DOMAIN // MATERIALS_INFORMATICS · FINITE_ELEMENT_SURROGATES · DISTRIBUTED_SYSTEMS</text>
+</svg>

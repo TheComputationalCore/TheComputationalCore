@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="100%">
+  <rect width="1200" height="290" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+  <text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#38BDF8" letter-spacing="1.2">THE COMPUTATIONAL CORE · MULTI-DOMAIN ARCHITECTURE</text>
+
+  
+  <g transform="translate(36, 58)">
+    <rect width="272" height="202" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="0" y="0" width="272" height="4" rx="2" fill="#38BDF8" />
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">🧠 Applied ML &amp; XAI</text>
+    <text x="20" y="64" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Python · Scikit-Learn</text>
+    <text x="20" y="90" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• SHAP Feature Attribution</text>
+    <text x="20" y="116" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Surrogate &amp; Surfacing Models</text>
+    <text x="20" y="142" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• NumPy · Pandas · SciPy</text>
+    <text x="20" y="168" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Matplotlib · Seaborn</text>
+  </g>
+
+  
+  <g transform="translate(324, 58)">
+    <rect width="272" height="202" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="0" y="0" width="272" height="4" rx="2" fill="#34D399" />
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">⚙️ Physics &amp; Robotics</text>
+    <text x="20" y="64" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• ANSYS Finite Element Analysis</text>
+    <text x="20" y="90" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Materials Informatics</text>
+    <text x="20" y="116" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Intelligent Manufacturing</text>
+    <text x="20" y="142" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Mechatronics &amp; Control</text>
+    <text x="20" y="168" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Experimental Metallurgy</text>
+  </g>
+
+  
+  <g transform="translate(612, 58)">
+    <rect width="272" height="202" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="0" y="0" width="272" height="4" rx="2" fill="#818CF8" />
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">⚡ Distributed Systems</text>
+    <text x="20" y="64" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Java 17/21 · Spring Boot 3</text>
+    <text x="20" y="90" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Spring Security (RBAC/CSRF)</text>
+    <text x="20" y="116" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Redis Caching &amp; WebSockets</text>
+    <text x="20" y="142" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• PostgreSQL · REST / OpenAPI</text>
+    <text x="20" y="168" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Flask · React · Thymeleaf</text>
+  </g>
+
+  
+  <g transform="translate(900, 58)">
+    <rect width="264" height="202" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="0" y="0" width="264" height="4" rx="2" fill="#F59E0B" />
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">🐳 MLOps &amp; Cloud</text>
+    <text x="20" y="64" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Docker Multi-Stage Builds</text>
+    <text x="20" y="90" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• GitHub Actions CI/CD</text>
+    <text x="20" y="116" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Render Cloud Deployments</text>
+    <text x="20" y="142" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Reproducible Pipelines</text>
+    <text x="20" y="168" font-family="ui-monospace, monospace" font-size="12.5" fill="#94A3B8">• Git · Linux · Environment Config</text>
+  </g>
+</svg>

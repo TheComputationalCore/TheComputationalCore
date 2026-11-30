@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="100%">
+  <rect width="1200" height="165" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="36" y="36" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#0284C7" letter-spacing="1.2">END-TO-END COMPUTATIONAL ENGINEERING LIFECYCLE</text>
+
+  <g transform="translate(36, 56)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif">
+    <rect x="0" y="0" width="205" height="82" rx="8" fill="#FFFFFF" stroke="#0284C7" />
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#0284C7">01. Physical &amp; Lab Data</text>
+    <text x="16" y="54" font-size="12" fill="#475569">ANSYS FEA &amp; Experiments</text>
+
+    <path d="M 213,41 L 233,41" stroke="#94A3B8" stroke-width="2" />
+
+    <rect x="240" y="0" width="205" height="82" rx="8" fill="#FFFFFF" stroke="#4F46E5" />
+    <text x="256" y="30" font-size="13" font-weight="700" fill="#4F46E5">02. Surrogate Modeling</text>
+    <text x="256" y="54" font-size="12" fill="#475569">Scikit-Learn &amp; Validation</text>
+
+    <path d="M 453,41 L 473,41" stroke="#94A3B8" stroke-width="2" />
+
+    <rect x="480" y="0" width="205" height="82" rx="8" fill="#FFFFFF" stroke="#059669" />
+    <text x="496" y="30" font-size="13" font-weight="700" fill="#059669">03. Explainability (XAI)</text>
+    <text x="496" y="54" font-size="12" fill="#475569">SHAP Feature Attribution</text>
+
+    <path d="M 693,41 L 713,41" stroke="#94A3B8" stroke-width="2" />
+
+    <rect x="720" y="0" width="205" height="82" rx="8" fill="#FFFFFF" stroke="#D97706" />
+    <text x="736" y="30" font-size="13" font-weight="700" fill="#D97706">04. Scalable API &amp; State</text>
+    <text x="736" y="54" font-size="12" fill="#475569">Spring Boot · Flask · Redis</text>
+
+    <path d="M 933,41 L 953,41" stroke="#94A3B8" stroke-width="2" />
+
+    <rect x="960" y="0" width="168" height="82" rx="8" fill="#FFFFFF" stroke="#DB2777" />
+    <text x="976" y="30" font-size="13" font-weight="700" fill="#DB2777">05. Cloud CI/CD</text>
+    <text x="976" y="54" font-size="12" fill="#475569">Docker · Actions · Live</text>
+  </g>
+</svg>

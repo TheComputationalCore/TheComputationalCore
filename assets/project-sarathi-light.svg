@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%">
+  <rect width="1200" height="175" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="0" y="0" width="8" height="175" rx="4" fill="#4F46E5" />
+  <text x="36" y="42" font-family="ui-monospace, monospace" font-size="12" fill="#4F46E5" letter-spacing="1">03 // DISTRIBUTED SYSTEMS · REAL-TIME EVENT ARCHITECTURE</text>
+  <text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="26" font-weight="700" fill="#0F172A">🚌 Sarathi — Distributed Mobility Network</text>
+  <text x="36" y="116" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" fill="#475569">Real-time bus reservation platform with Redis state coordination, WebSocket telemetry, and React SPA.</text>
+  <g transform="translate(36, 134)" font-family="ui-monospace, monospace" font-size="11.5">
+    <rect width="135" height="24" rx="4" fill="#EEF2FF" /><text x="12" y="16" fill="#4338CA">Spring Boot 3</text>
+    <rect x="145" y="0" width="145" height="24" rx="4" fill="#FEE2E2" /><text x="157" y="16" fill="#B91C1C">Redis + WebSockets</text>
+    <rect x="300" y="0" width="145" height="24" rx="4" fill="#E0F2FE" /><text x="312" y="16" fill="#0369A1">React + PostgreSQL</text>
+  </g>
+  <g transform="translate(895, 38)">
+    <line x1="30" y1="50" x2="120" y2="20" stroke="#4F46E5" stroke-width="1.8" />
+    <line x1="30" y1="50" x2="120" y2="80" stroke="#4F46E5" stroke-width="1.8" />
+    <line x1="120" y1="20" x2="210" y2="50" stroke="#0284C7" stroke-width="1.8" />
+    <line x1="120" y1="80" x2="210" y2="50" stroke="#0284C7" stroke-width="1.8" />
+    <circle cx="30" cy="50" r="10" fill="#4F46E5" />
+    <circle cx="120" cy="20" r="10" fill="#DC2626" />
+    <circle cx="120" cy="80" r="10" fill="#059669" />
+    <circle cx="210" cy="50" r="10" fill="#0284C7" />
+  </g>
+</svg>
