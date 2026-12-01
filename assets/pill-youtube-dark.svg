@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 36" width="264" height="36">
+  <rect x="0.75" y="0.75" width="262.5" height="34.5" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+  <polygon points="15,13 15,23 23,18" fill="#FF0000" />
+  <text x="32" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">YOUTUBE</text>
+  <line x1="92" y1="9" x2="92" y2="27" stroke="#334155" stroke-width="1" />
+  <text x="103" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F87171">@TheComputationalCore</text>
+</svg>
