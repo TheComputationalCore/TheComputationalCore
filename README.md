@@ -11,13 +11,27 @@
 
 <p align="center">
   <a href="mailto:dineshchandra962@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dineshchandra962%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/pill-email-light.svg" />
+      <img src="assets/pill-email-dark.svg" alt="Email dineshchandra962@gmail.com" />
+    </picture>
   </a>
+  &nbsp;
   <a href="https://www.youtube.com/@TheComputationalCore">
-    <img src="https://img.shields.io/badge/YouTube-%40TheComputationalCore-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/pill-youtube-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/pill-youtube-light.svg" />
+      <img src="assets/pill-youtube-dark.svg" alt="YouTube @TheComputationalCore" />
+    </picture>
   </a>
+  &nbsp;
   <a href="https://iopscience.iop.org/article/10.1088/1757-899X/998/1/012061">
-    <img src="https://img.shields.io/badge/IOP_Paper-DOI_10.1088%2F1757--899X-0284C7?style=for-the-badge&logo=googlescholar&logoColor=white" alt="IOP Publication" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/pill-iop-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/pill-iop-light.svg" />
+      <img src="assets/pill-iop-dark.svg" alt="IOP Publication DOI 10.1088/1757-899X/998/1/012061" />
+    </picture>
   </a>
 </p>
 
@@ -54,7 +68,8 @@
 | Credential / Focus | Details |
 | :--- | :--- |
 | **Academic Distinction** | **B.Tech in Mechanical Engineering**, Vardhaman College of Engineering, Hyderabad — **CGPA: `9.74 / 10.0`** (**2nd Rank in Branch**, First Class with Distinction) |
-| **Research Domains** | Physics-Informed & Surrogate Modeling · Materials Informatics · Intelligent Manufacturing · Robotics, Mechatronics & Control · Explainable AI (SHAP) · ANSYS FEA · MLOps |
+| **Computational Science & ML** | Physics-Informed & Surrogate Modeling · Materials Informatics · Explainable AI (SHAP) · ANSYS FEA · Robotics, Mechatronics & Control · MLOps |
+| **Systems & Cloud Engineering** | Distributed Backend Architecture (Java / Spring Boot 3) · Event-Driven State Synchronization · Containerization (Docker) · DevSecOps & CI/CD |
 
 <br />
 
@@ -129,6 +144,5 @@ Production-grade HR platform managing the complete employee lifecycle with autom
 
 <p align="center">
   <strong>Open to collaborations in Applied ML, Computational Science &amp; Engineering, Robotics &amp; Production Systems</strong><br />
-  <sub>Architected by <strong>Dinesh Chandra (@TheComputationalCore)</strong> · Hyderabad, India</sub><br /><br />
-  <img src="https://komarev.com/ghpvc/?username=TheComputationalCore&label=Profile+Views&color=0284c7&style=flat-square" alt="Profile Views" />
+  <sub>Architected by <strong>Dinesh Chandra (@TheComputationalCore)</strong> · Hyderabad, India</sub>
 </p>
